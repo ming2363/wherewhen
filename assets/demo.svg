@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400">
+  <defs>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B111C"/>
+      <stop offset="100%" stop-color="#152235"/>
+    </linearGradient>
+    <linearGradient id="lightBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF3FF"/>
+      <stop offset="30%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#F7F9FC"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .f-mono { font-family: "SF Mono", "Menlo", "DIN Alternate", Consolas, monospace; }
+
+      @keyframes pulseRing {
+        0%, 100% { r: 10px; opacity: 0.95; }
+        50% { r: 16px; opacity: 0.35; }
+      }
+      @keyframes sweepWinter {
+        0%, 36% { opacity: 0.95; }
+        46%, 100% { opacity: 0.0; }
+      }
+      @keyframes sweepEquinox {
+        0%, 38% { opacity: 0.0; }
+        50%, 100% { opacity: 1.0; }
+      }
+      @keyframes strikeX {
+        0%, 34% { stroke-dashoffset: 36; opacity: 0; }
+        45%, 100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes finalLock {
+        0%, 56% { opacity: 0.18; transform: translateY(4px); }
+        68%, 100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes scanCurve {
+        0%, 15% { stroke-dashoffset: 310; }
+        55%, 100% { stroke-dashoffset: 0; }
+      }
+      .ring-anim { animation: pulseRing 2.2s ease-in-out infinite; }
+      .win-ray { animation: sweepWinter 9s ease-in-out infinite; }
+      .eq-ray { animation: sweepEquinox 9s ease-in-out infinite; }
+      .strike-line { stroke-dasharray: 36; animation: strikeX 9s ease-out infinite; }
+      .lock-card { animation: finalLock 9s ease-out infinite; }
+      .curve-line { stroke-dasharray: 310; animation: scanCurve 9s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- 外框阴影底板 -->
+  <rect x="14" y="14" width="792" height="372" rx="20" fill="#0F172A" filter="url(#cardShadow)"/>
+
+  <!-- 左舞台：深色三维空间与太阳天球阴影沙盘 -->
+  <clipPath id="leftClip">
+    <path d="M 34 14 H 416 V 386 H 34 A 20 20 0 0 1 14 366 V 34 A 20 20 0 0 1 34 14 Z"/>
+  </clipPath>
+  <g clip-path="url(#leftClip)">
+    <rect x="14" y="14" width="402" height="372" fill="url(#darkBg)"/>
+    <!-- 透视地面网格 -->
+    <g stroke="#22354F" stroke-width="1" opacity="0.65">
+      <line x1="20" y1="265" x2="410" y2="225"/>
+      <line x1="20" y1="305" x2="410" y2="262"/>
+      <line x1="20" y1="348" x2="410" y2="302"/>
+      <line x1="75" y1="215" x2="35" y2="380"/>
+      <line x1="165" y1="215" x2="145" y2="380"/>
+      <line x1="255" y1="215" x2="265" y2="380"/>
+      <line x1="345" y1="215" x2="380" y2="380"/>
+    </g>
+
+    <!-- 左上角标 -->
+    <rect x="30" y="28" width="192" height="26" rx="13" fill="#101B2B" stroke="#294263"/>
+    <circle cx="44" cy="41" r="4" fill="#20E2FF"/>
+    <text x="56" y="45" class="f-mono" font-size="11" fill="#BDD0E7">STAGE A · 3D SHADOW</text>
+
+    <!-- 街道沥青带 -->
+    <polygon points="14,296 416,252 416,326 14,376" fill="#1B283A" stroke="#2D4563"/>
+
+    <!-- 三维建筑体块：3F农行 + 26F高楼 + 6F怡和园 -->
+    <polygon points="82,92 132,84 132,248 82,256" fill="#B5A18B" stroke="#DFCBB5" stroke-width="1"/>
+    <polygon points="132,84 158,98 158,256 132,248" fill="#D5C2AC" stroke="#EFE1D1" stroke-width="1"/>
+    <polygon points="58,214 128,205 128,266 58,275" fill="#8C5B49" stroke="#BA8571" stroke-width="1"/>
+    <polygon points="154,196 346,176 346,248 154,268" fill="#B4896E" stroke="#DFB59B" stroke-width="1"/>
+
+    <!-- 3.0x 内嵌脉冲放大镜：0352 & 怡和园 -->
+    <circle cx="242" cy="236" r="10" fill="none" stroke="#20E2FF" stroke-width="2" class="ring-anim"/>
+    <circle cx="242" cy="236" r="3.5" fill="#20E2FF"/>
+    <polyline points="242,236 270,136 290,136" fill="none" stroke="#20E2FF" stroke-width="1.5"/>
+    <rect x="288" y="112" width="114" height="50" rx="9" fill="#0D1726" stroke="#20E2FF" stroke-opacity="0.7"/>
+    <text x="298" y="131" class="f-sans" font-size="11" font-weight="700" fill="#F8FAFC">3.0× 招牌追焦</text>
+    <text x="298" y="149" class="f-mono" font-size="10" fill="#20E2FF">0352 · 操场城255</text>
+
+    <!-- 路灯立杆 (205, 326) -> (205, 256) -->
+    <line x1="205" y1="326" x2="205" y2="256" stroke="#F8FAFC" stroke-width="3.5"/>
+    <circle cx="205" cy="256" r="4.5" fill="#FFB830"/>
+
+    <!-- 实拍基准影线 (Az 293.4°) -->
+    <line x1="205" y1="326" x2="96" y2="314" stroke="#20E2FF" stroke-width="3" stroke-dasharray="5,3"/>
+    <text x="42" y="306" class="f-sans" font-size="11" font-weight="600" fill="#20E2FF">实拍影向 293.4°</text>
+
+    <!-- 冬至错误阴影扇区 (偏差 50.7°) -->
+    <g class="win-ray">
+      <polygon points="205,326 96,314 156,268" fill="#FF525C" fill-opacity="0.28"/>
+      <line x1="205" y1="326" x2="156" y2="268" stroke="#FF525C" stroke-width="3.5"/>
+      <circle cx="268" cy="196" r="11" fill="#FFB830" fill-opacity="0.35"/>
+      <circle cx="268" cy="196" r="6" fill="#FFF3C4"/>
+      <line x1="268" y1="196" x2="205" y2="256" stroke="#FF525C" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="148" y="259" class="f-sans" font-size="11" font-weight="700" fill="#FF6B74">冬至模拟 344° (偏 50.7°)</text>
+    </g>
+
+    <!-- 春分正确太阳与重合阴影 (Az 113.45°, El 24.80°) -->
+    <g class="eq-ray">
+      <polygon points="205,326 205,256 96,314" fill="#34EBA4" fill-opacity="0.22"/>
+      <line x1="205" y1="326" x2="96" y2="314" stroke="#34EBA4" stroke-width="4"/>
+      <circle cx="378" cy="158" r="16" fill="#FFB830" fill-opacity="0.28"/>
+      <circle cx="378" cy="158" r="8" fill="#FFF6D6"/>
+      <line x1="378" y1="158" x2="205" y2="256" stroke="#FFE07D" stroke-width="2"/>
+      <text x="98" y="346" class="f-sans" font-size="11" font-weight="700" fill="#34EBA4">春分影向完全重合 [误差 &lt; 0.2°]</text>
+    </g>
+  </g>
+
+  <!-- 右舞台：明亮科研推理画布 (#F7F9FC) -->
+  <clipPath id="rightClip">
+    <path d="M 416 14 H 786 A 20 20 0 0 1 806 34 V 366 A 20 20 0 0 1 786 386 H 416 Z"/>
+  </clipPath>
+  <g clip-path="url(#rightClip)">
+    <rect x="416" y="14" width="390" height="372" fill="url(#lightBg)"/>
+
+    <!-- 顶部 //// 科研抬头 -->
+    <g fill="#2563EB">
+      <polygon points="438,38 443,38 439,50 434,50"/>
+      <polygon points="446,38 451,38 447,50 442,50"/>
+      <polygon points="454,38 459,38 455,50 450,50"/>
+      <polygon points="462,38 467,38 463,50 458,50"/>
+    </g>
+    <text x="475" y="49" class="f-sans" font-size="13" font-weight="700" fill="#1E293B">四阶时间消歧</text>
+    <text x="708" y="48" class="f-mono" font-size="11" fill="#64748B">40.105° N</text>
+
+    <text x="436" y="84" class="f-sans" font-size="22" font-weight="800" fill="#0F172A">哪一个季节与年份不算？</text>
+
+    <!-- 全年太阳方位残差曲线卡片 -->
+    <rect x="436" y="100" width="350" height="106" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="450" y="120" class="f-sans" font-size="11" font-weight="600" fill="#64748B">EL = 24.8° 时各节气太阳方位角残差 |ΔAz|</text>
+    <line x1="452" y1="184" x2="770" y2="184" stroke="#CBD5E1" stroke-width="1"/>
+    <polyline points="462,130 518,144 574,165 630,183 692,158 754,148" fill="none" stroke="#2563EB" stroke-width="2.6" class="curve-line"/>
+    <circle cx="630" cy="183" r="5" fill="#10B981"/>
+    <text x="450" y="198" class="f-sans" font-size="10" fill="#64748B">冬至 50.7°</text>
+    <text x="606" y="198" class="f-sans" font-size="10" font-weight="700" fill="#059669">春分 0.3°</text>
+    <text x="728" y="198" class="f-sans" font-size="10" fill="#64748B">夏至 34.1°</text>
+
+    <!-- 候选假说动态划除栏 -->
+    <g transform="translate(436, 218)">
+      <!-- 候选1: 冬至 划掉 -->
+      <rect x="0" y="0" width="108" height="46" rx="10" fill="#FFF1F2" stroke="#FECDD3"/>
+      <text x="12" y="19" class="f-sans" font-size="12" font-weight="700" fill="#9F1239">12月 冬至</text>
+      <text x="12" y="36" class="f-sans" font-size="10" fill="#BE123C">影偏 50.7°</text>
+      <line x1="78" y1="11" x2="98" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+      <line x1="98" y1="11" x2="78" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+
+      <!-- 候选2: 秋分 划掉 -->
+      <rect x="120" y="0" width="108" height="46" rx="10" fill="#FFF1F2" stroke="#FECDD3"/>
+      <text x="132" y="19" class="f-sans" font-size="12" font-weight="700" fill="#9F1239">09.24 秋分</text>
+      <text x="132" y="36" class="f-sans" font-size="10" fill="#BE123C">树冠仍浓绿</text>
+      <line x1="198" y1="11" x2="218" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+      <line x1="218" y1="11" x2="198" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+
+      <!-- 候选3: 2026春分 划掉 -->
+      <rect x="240" y="0" width="110" height="46" rx="10" fill="#FFF1F2" stroke="#FECDD3"/>
+      <text x="252" y="19" class="f-sans" font-size="12" font-weight="700" fill="#9F1239">2026 春分</text>
+      <text x="252" y="36" class="f-sans" font-size="10" fill="#BE123C">气象档案多云</text>
+      <line x1="320" y1="11" x2="340" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+      <line x1="340" y1="11" x2="320" y2="35" stroke="#E11D48" stroke-width="3" stroke-linecap="round" class="strike-line"/>
+    </g>
+
+    <!-- 终局唯一押注卡片 -->
+    <g class="lock-card">
+      <rect x="436" y="278" width="350" height="90" rx="14" fill="#0F172A" stroke="#2563EB" stroke-width="1.5"/>
+      <text x="454" y="301" class="f-sans" font-size="12" font-weight="700" fill="#34EBA4">唯一时空押注 · 大同平城区操场城街（桔子酒店 7 层）</text>
+      <text x="454" y="324" class="f-mono" font-size="13" font-weight="700" fill="#38BDF8">40.104687° N ,  113.284403° E   (H = 22.5m)</text>
+      <text x="454" y="353" class="f-mono" font-size="22" font-weight="800" fill="#FBBF24">2025.03.20   08:49</text>
+      <text x="692" y="352" class="f-sans" font-size="12" font-weight="700" fill="#F8FAFC">北京时间</text>
+    </g>
+  </g>
+
+  <!-- 中缝分割细线 -->
+  <line x1="416" y1="14" x2="416" y2="386" stroke="#334155" stroke-width="1"/>
+</svg>
