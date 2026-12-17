@@ -16,6 +16,17 @@
 
 _暂无_
 
+## [1.1.0] - 2026-12-17
+
+### 🔧 变更
+
+- 将 `wherewhen` 默认交付策略升级为**精确时空结论 + 1080p 真实推理过程视频同步输出**：只要用户上传实景照片/视频询问拍摄地点与时间，即默认跑完取证、情绪配音、关键帧目视质检与全片编码四步流程，无需用户二次追问；仅当用户明确要求“只要文字/不用生成视频”时跳过视频渲染
+- 同步更新 `skill/wherewhen/SKILL.md`、`skill/wherewhen/agents/openai.yaml` 与 `README.md` 的默认交付说明
+
+### 🐛 修复
+
+- 修正 `README.md` 运行环境要求列表项的一处格式缺空格问题
+
 ## [1.0.0] - 2026-12-16
 
 ### ✨ 新增
@@ -27,5 +38,6 @@ _暂无_
 - 一键安装脚本 `install.sh`：自动识别并安装至 Claude Code、Codex、Antigravity，支持指定软件、版本查询、卸载及旧版本自动备份
 - MIT 许可证与 GitHub Release 自动发布工作流
 
-[未发布]: https://github.com/ming2363/wherewhen/compare/v1.0.0...HEAD
+[未发布]: https://github.com/ming2363/wherewhen/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ming2363/wherewhen/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ming2363/wherewhen/releases/tag/v1.0.0

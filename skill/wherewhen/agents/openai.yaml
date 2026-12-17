@@ -1,5 +1,5 @@
 interface:
   display_name: "wherewhen · 看图断时空"
-  short_description: "仅限实景照片/视频反推精确拍摄地点与具体到分钟的时刻，以及生成真实推理过程动态视频"
+  short_description: "仅限实景照片/视频反推精确拍摄地点与具体到分钟的时刻，并默认同步生成真实推理过程动态视频"
 policy:
   allow_implicit_invocation: true
